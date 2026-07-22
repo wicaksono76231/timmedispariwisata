@@ -39,87 +39,74 @@
     </style>
 </head>
 <body class="font-sans bg-gray-50 text-gray-700">
+    <!-- HEADER UTAMA: LOGO DI PALING ATAS -->
+    <header class="bg-primary py-4 shadow-md">
+        <div class="container mx-auto px-4 text-center">
+            <!-- LOGO UTAMA DI ATAS -->
+            <img 
+                src="https://i.imgur.com/9Z7XpQy.png" 
+                alt="Logo Tim Medis Pariwisata" 
+                class="h-24 w-auto mx-auto mb-2 rounded-full border-4 border-white/40 shadow-lg"
+            >
+            <h1 class="text-[clamp(1.8rem,4vw,2.5rem)] font-bold text-white text-shadow">
+                Tim Medis Pariwisata
+            </h1>
+            <p class="text-blue-100">Layanan Medis Profesional & Siaga 24 Jam di Kawasan Wisata</p>
+        </div>
+    </header>
+
     <!-- Navigasi -->
-    <nav class="bg-primary text-white shadow-lg fixed w-full z-10 transition-all duration-300" id="navbar">
-        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between items-center py-4">
-                <div class="flex items-center space-x-3">
-                    <!-- Logo Baru -->
-                    <img src="https://i.imgur.com/9Z7XpQy.png" alt="Logo Tim Medis Pariwisata" class="h-14 w-auto rounded-full border-2 border-white/30">
-                    <span class="text-xl font-bold">Tim Medis Pariwisata</span>
-                </div>
-                <div class="hidden md:flex space-x-8">
-                    <a href="#beranda" class="hover:text-blue-200 transition-colors">Beranda</a>
-                    <a href="#tentang" class="hover:text-blue-200 transition-colors">Tentang Kami</a>
-                    <a href="#layanan" class="hover:text-blue-200 transition-colors">Layanan</a>
-                    <a href="#kontak" class="hover:text-blue-200 transition-colors">Kontak</a>
-                </div>
-                <button class="md:hidden text-xl">
-                    <i class="fa fa-bars"></i>
-                </button>
+    <nav class="bg-white shadow-lg sticky top-0 z-10">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center space-x-8 py-3">
+                <a href="#beranda" class="text-primary font-semibold hover:text-secondary transition-colors">Beranda</a>
+                <a href="#tentang" class="text-primary font-semibold hover:text-secondary transition-colors">Tentang</a>
+                <a href="#layanan" class="text-primary font-semibold hover:text-secondary transition-colors">Layanan</a>
+                <a href="#kontak" class="text-primary font-semibold hover:text-secondary transition-colors">Kontak</a>
             </div>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <header id="beranda" class="pt-24 pb-16 md:pt-32 md:pb-24 bg-gradient-to-br from-primary to-secondary text-white">
-        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mx-auto text-center">
-                <h1 class="text-[clamp(2.5rem,5vw,3.5rem)] font-bold leading-tight mb-6 text-shadow">
-                    Layanan Medis Profesional & Siaga di Kawasan Wisata
-                </h1>
-                <p class="text-xl mb-8 text-blue-100">
-                    Menjamin Keselamatan dan Kenyamanan Pengunjung dengan Standar Pelayanan Kesehatan Tinggi
-                </p>
-                <a href="#kontak" class="inline-block bg-accent hover:bg-red-600 text-white font-semibold py-3 px-8 rounded-full transition-all shadow-lg hover:shadow-xl">
-                    Hubungi Kami
-                </a>
-            </div>
+    <section id="beranda" class="py-16 md:py-24 bg-gradient-to-br from-primary to-secondary text-white">
+        <div class="container mx-auto px-4 text-center max-w-3xl">
+            <h2 class="text-[clamp(2rem,5vw,3rem)] font-bold mb-6 text-shadow">
+                Keselamatan Anda Adalah Prioritas Kami
+            </h2>
+            <p class="text-xl mb-8 text-blue-100">
+                Tim medis terlatih, siap merespons cepat setiap kondisi kesehatan di kawasan wisata.
+            </p>
+            <a href="#kontak" class="inline-block bg-accent hover:bg-red-600 text-white font-semibold py-3 px-8 rounded-full transition-all shadow-lg">
+                Hubungi Segera
+            </a>
         </div>
-    </header>
+    </section>
 
     <!-- Tentang Kami -->
     <section id="tentang" class="py-20 bg-white">
-        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="container mx-auto px-4 max-w-4xl">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold text-primary mb-4">Tentang Kami</h2>
-                <p class="text-gray-600 max-w-2xl mx-auto">Tim medis terlatih yang berdedikasi untuk melayani kebutuhan kesehatan di area pariwisata</p>
+                <p class="text-gray-600">Unit pelayanan kesehatan yang berdedikasi menjamin keamanan wisatawan</p>
             </div>
             <div class="grid md:grid-cols-2 gap-12 items-center">
                 <div>
                     <p class="mb-4 leading-relaxed">
-                        <strong>Tim Medis Pariwisata</strong> adalah unit pelayanan kesehatan yang bergerak di bidang pencegahan dan penanganan darurat medis di kawasan wisata. Kami terdiri dari tenaga medis bersertifikat, peralatan lengkap, dan sistem siaga cepat.
+                        <strong>Tim Medis Pariwisata</strong> bergerak di bidang pencegahan dan penanganan darurat medis di kawasan wisata. Kami terdiri dari tenaga medis bersertifikat, peralatan lengkap, dan sistem siaga cepat.
                     </p>
                     <p class="mb-4 leading-relaxed">
-                        Misi kami adalah memberikan rasa aman bagi setiap pengunjung dan wisatawan, memastikan setiap kejadian medis dapat ditangani dengan cepat, tepat, dan profesional sesuai standar pelayanan rumah sakit.
+                        Misi kami adalah memberikan rasa aman bagi setiap pengunjung, memastikan setiap kejadian medis ditangani dengan cepat, tepat, dan profesional.
                     </p>
-                    <div class="flex items-center mt-8">
-                        <div class="bg-primary/10 rounded-full p-3 mr-4">
-                            <i class="fa fa-medkit text-primary text-xl"></i>
-                        </div>
-                        <div>
-                            <h4 class="font-semibold">Standar Internasional</h4>
-                            <p class="text-gray-500 text-sm">Prosedur medis teruji & terakreditasi</p>
-                        </div>
-                    </div>
                 </div>
                 <div class="bg-neutral p-8 rounded-xl shadow-lg">
                     <div class="grid grid-cols-2 gap-4">
-                        <div class="bg-white p-6 rounded-lg shadow card-hover">
+                        <div class="bg-white p-6 rounded-lg shadow text-center card-hover">
                             <h3 class="font-bold text-3xl text-primary mb-2">24/7</h3>
                             <p class="text-gray-600">Siaga Penuh Waktu</p>
                         </div>
-                        <div class="bg-white p-6 rounded-lg shadow card-hover">
-                            <h3 class="font-bold text-3xl text-primary mb-2">15+</h3>
-                            <p class="text-gray-600">Tenaga Medis Ahli</p>
-                        </div>
-                        <div class="bg-white p-6 rounded-lg shadow card-hover">
+                        <div class="bg-white p-6 rounded-lg shadow text-center card-hover">
                             <h3 class="font-bold text-3xl text-primary mb-2">5 Menit</h3>
-                            <p class="text-gray-600">Waktu Respon Cepat</p>
-                        </div>
-                        <div class="bg-white p-6 rounded-lg shadow card-hover">
-                            <h3 class="font-bold text-3xl text-primary mb-2">100%</h3>
-                            <p class="text-gray-600">Peralatan Lengkap</p>
+                            <p class="text-gray-600">Respon Cepat</p>
                         </div>
                     </div>
                 </div>
@@ -129,53 +116,31 @@
 
     <!-- Layanan Kami -->
     <section id="layanan" class="py-20 bg-neutral">
-        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="container mx-auto px-4 max-w-5xl">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold text-primary mb-4">Layanan Kami</h2>
-                <p class="text-gray-600 max-w-2xl mx-auto">Ruang lingkup pelayanan medis pariwisata yang kami sediakan</p>
             </div>
             <div class="grid md:grid-cols-3 gap-8">
                 <div class="bg-white p-8 rounded-xl shadow-md card-hover">
                     <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
                         <i class="fa fa-ambulance text-primary text-xl"></i>
                     </div>
-                    <h3 class="text-xl font-semibold mb-3">Pertolongan Pertama & Darurat</h3>
-                    <p class="text-gray-600">Penanganan segera kecelakaan, pingsan, luka, dan kondisi darurat lainnya di lokasi kejadian.</p>
+                    <h3 class="text-xl font-semibold mb-3">Pertolongan Pertama</h3>
+                    <p class="text-gray-600">Penanganan segera di lokasi kejadian.</p>
                 </div>
                 <div class="bg-white p-8 rounded-xl shadow-md card-hover">
                     <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
                         <i class="fa fa-stethoscope text-primary text-xl"></i>
                     </div>
-                    <h3 class="text-xl font-semibold mb-3">Pemeriksaan Kesehatan Umum</h3>
-                    <p class="text-gray-600">Pengecekan kondisi fisik, pengobatan ringan, dan konsultasi kesehatan bagi wisatawan.</p>
+                    <h3 class="text-xl font-semibold mb-3">Pemeriksaan Umum</h3>
+                    <p class="text-gray-600">Konsultasi dan pengecekan kondisi tubuh.</p>
                 </div>
                 <div class="bg-white p-8 rounded-xl shadow-md card-hover">
                     <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
                         <i class="fa fa-exchange text-primary text-xl"></i>
                     </div>
-                    <h3 class="text-xl font-semibold mb-3">Evakuasi & Rujukan Medis</h3>
-                    <p class="text-gray-600">Pemindahan pasien dengan aman dan nyaman ke rumah sakit rujukan terdekat jika diperlukan.</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-md card-hover">
-                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
-                        <i class="fa fa-graduation-cap text-primary text-xl"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-3">Edukasi & Pencegahan</h3>
-                    <p class="text-gray-600">Sosialisasi standar keselamatan dan cara menjaga kesehatan saat berlibur di alam terbuka.</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-md card-hover">
-                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
-                        <i class="fa fa-medkit text-primary text-xl"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-3">Ketersediaan Apotek Lapangan</h3>
-                    <p class="text-gray-600">Persediaan obat-obatan dasar dan alat kesehatan pendukung yang selalu siap digunakan.</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl shadow-md card-hover">
-                    <div class="w-14 h-14 bg-primary/10 rounded-full flex items-center justify-center mb-6">
-                        <i class="fa fa-users text-primary text-xl"></i>
-                    </div>
-                    <h3 class="text-xl font-semibold mb-3">Kerjasama & Bantuan</h3>
-                    <p class="text-gray-600">Terintegrasi dengan tim keamanan dan manajemen kawasan wisata untuk koordinasi yang efektif.</p>
+                    <h3 class="text-xl font-semibold mb-3">Evakuasi Medis</h3>
+                    <p class="text-gray-600">Rujukan aman ke rumah sakit terdekat.</p>
                 </div>
             </div>
         </div>
@@ -183,49 +148,43 @@
 
     <!-- Kontak -->
     <section id="kontak" class="py-20 bg-white">
-        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="container mx-auto px-4 max-w-4xl">
             <div class="text-center mb-16">
                 <h2 class="text-3xl font-bold text-primary mb-4">Hubungi Kami</h2>
-                <p class="text-gray-600 max-w-2xl mx-auto">Siap melayani dan menjawab pertanyaan Anda seputar layanan kesehatan</p>
             </div>
-            <div class="max-w-4xl mx-auto bg-neutral rounded-2xl shadow-xl overflow-hidden">
-                <div class="grid md:grid-cols-5">
-                    <div class="md:col-span-2 bg-primary p-8 text-white">
+            <div class="bg-neutral rounded-2xl shadow-xl overflow-hidden">
+                <div class="grid md:grid-cols-2">
+                    <div class="bg-primary p-8 text-white">
                         <h3 class="text-2xl font-semibold mb-6">Informasi Kontak</h3>
                         <ul class="space-y-4">
                             <li class="flex items-start">
                                 <i class="fa fa-map-marker mt-1 mr-3"></i>
-                                <span>Pos Induk / Kantor Layanan Kesehatan<br>Kawasan Wisata Utama</span>
+                                <span>Pos Induk Kawasan Wisata</span>
                             </li>
                             <li class="flex items-center">
                                 <i class="fa fa-phone mr-3"></i>
-                                <span class="font-semibold">Hotline: 119 / (021) 1234567</span>
+                                <span class="font-semibold">Hotline: 119</span>
                             </li>
                             <li class="flex items-center">
                                 <i class="fa fa-envelope mr-3"></i>
                                 <span>info@timmedispariwisata.id</span>
                             </li>
-                            <li class="flex items-center">
-                                <i class="fa fa-clock-o mr-3"></i>
-                                <span>Siaga 24 Jam / 7 Hari Seminggu</span>
-                            </li>
                         </ul>
+                        <div class="mt-8 pt-6 border-t border-white/20">
+                            <p class="font-semibold">Koordinator: Arif Wicaksono</p>
+                        </div>
                     </div>
-                    <div class="md:col-span-3 p-8">
+                    <div class="p-8">
                         <form>
                             <div class="mb-4">
-                                <label class="block text-gray-700 font-semibold mb-2" for="nama">Nama Lengkap</label>
-                                <input type="text" id="nama" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                                <label class="block text-gray-700 font-semibold mb-2">Nama Lengkap</label>
+                                <input type="text" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50">
                             </div>
                             <div class="mb-4">
-                                <label class="block text-gray-700 font-semibold mb-2" for="email">Email</label>
-                                <input type="email" id="email" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary">
+                                <label class="block text-gray-700 font-semibold mb-2">Pesan</label>
+                                <textarea rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50"></textarea>
                             </div>
-                            <div class="mb-4">
-                                <label class="block text-gray-700 font-semibold mb-2" for="pesan">Pesan / Pertanyaan</label>
-                                <textarea id="pesan" rows="4" class="w-full px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-primary/50 focus:border-primary"></textarea>
-                            </div>
-                            <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-semibold py-3 px-4 rounded-md transition-colors">
+                            <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white font-semibold py-3 rounded-md">
                                 Kirim Pesan
                             </button>
                         </form>
@@ -237,48 +196,14 @@
 
     <!-- Footer -->
     <footer class="bg-gray-900 text-white py-12">
-        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center">
-                <div class="flex justify-center items-center space-x-2 mb-6">
-                    <img src="https://i.imgur.com/9Z7XpQy.png" alt="Logo Tim Medis Pariwisata" class="h-12 w-auto">
-                    <span class="text-xl font-bold">Tim Medis Pariwisata</span>
-                </div>
-                <p class="text-gray-400 mb-6">Profesionalisme, Kecepatan, dan Kepedulian untuk Keselamatan Anda</p>
-                <div class="border-t border-gray-800 pt-6">
-                    <p>&copy; 2026 Tim Medis Pariwisata. Hak Cipta Dilindungi Sepenuhnya.</p>
-                </div>
-            </div>
+        <div class="container mx-auto px-4 text-center">
+            <img src="https://i.imgur.com/9Z7XpQy.png" alt="Logo" class="h-16 w-auto mx-auto mb-4 rounded-full">
+            <p class="text-gray-400 mb-6">Profesionalisme & Kepedulian untuk Keselamatan Anda</p>
+            <p>&copy; 2026 Tim Medis Pariwisata - Arif Wicaksono. Hak Cipta Dilindungi.</p>
         </div>
     </footer>
 
-    <!-- Tombol Kembali ke Atas -->
-    <button id="to-top" class="fixed bottom-6 right-6 bg-accent text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg opacity-0 invisible transition-all">
-        <i class="fa fa-chevron-up"></i>
-    </button>
-
     <script>
-        // Navbar efek saat di-scroll
-        window.addEventListener('scroll', function() {
-            const navbar = document.getElementById('navbar');
-            if (window.scrollY > 50) {
-                navbar.classList.add('py-2', 'shadow-md');
-                navbar.classList.remove('py-4');
-            } else {
-                navbar.classList.add('py-4');
-                navbar.classList.remove('py-2', 'shadow-md');
-            }
-            
-            // Tombol kembali ke atas
-            const toTop = document.getElementById('to-top');
-            if (window.scrollY > 300) {
-                toTop.classList.remove('opacity-0', 'invisible');
-                toTop.classList.add('opacity-100', 'visible');
-            } else {
-                toTop.classList.add('opacity-0', 'invisible');
-                toTop.classList.remove('opacity-100', 'visible');
-            }
-        });
-
         // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
@@ -287,10 +212,6 @@
                     behavior: 'smooth'
                 });
             });
-        });
-
-        document.getElementById('to-top').addEventListener('click', function() {
-            window.scrollTo({top: 0, behavior: 'smooth'});
         });
     </script>
 </body>
